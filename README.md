@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1600 | [GYM105141I](https://codeforces.com/gym/105141/problem/I) | What should you do to your enemy? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/11/1128/solution/cf105141i.md) |
-| *2300 | [GYM104922B](https://codeforces.com/gym/104922/problem/B) | Intervals. And they line up. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/11/1128/solution/cf104922b.md) |
+| *1600 | [GYM106849L](https://codeforces.com/gym/106849/problem/L) | DP and some other information. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/11/1130/solution/cf106849l.md) |
+| *1700 | [GYM106849B](https://codeforces.com/gym/106849/problem/B) | Reverse pairs. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/11/1130/solution/cf106849b.md) |
