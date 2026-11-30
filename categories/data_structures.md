@@ -1,5 +1,6 @@
 | Difficulty | Problems | Hints | Solution |
 | -------- | -------- | -------- | -------- |
+| *1300 | [GYM106849F](https://codeforces.com/gym/106849/problem/F) | Adjustments. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1201/solution/cf106849f.md) |
 | *1400 | [GYM104375D](https://codeforces.com/gym/104375/problem/D) | The operation doesn't change which is bigger between elements.  | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/01/0116/solution/cf104375d.md) |
 | *1400 | [GYM106443M](https://codeforces.com/gym/106443/problem/M) | Update a linear function. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/04/0401/solution/cf106443m.md) |
 | *1400 | [GYM106414G](https://codeforces.com/gym/106414/problem/G) | In prefixes and suffixes. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/05/0505/solution/cf106414g.md) |

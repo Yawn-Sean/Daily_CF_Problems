@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1600 | [GYM106849L](https://codeforces.com/gym/106849/problem/L) | DP and some other information. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/11/1130/solution/cf106849l.md) |
-| *1700 | [GYM106849B](https://codeforces.com/gym/106849/problem/B) | Reverse pairs. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/11/1130/solution/cf106849b.md) |
+| *1300 | [GYM106849F](https://codeforces.com/gym/106849/problem/F) | Adjustments. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1201/solution/cf106849f.md) |
+| *1800 | [GYM106849C](https://codeforces.com/gym/106849/problem/C) | Row operations and column operations can be considered separately. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1201/solution/cf106849c.md) |
