@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1000 | [GYM106849J](https://codeforces.com/gym/106849/problem/J) | Cases. But your order of considering them matters. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1202/solution/cf106849j.md) |
-| *2200 | [GYM106849I](https://codeforces.com/gym/106849/problem/I) | Trees. Find the lowest anscestor such that ... | [Editorial](http://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1202/solution/cf106849i.md) |
+| *1100 | [GYM106849D](https://codeforces.com/gym/106849/problem/D) | Flipping? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1203/solution/cf106849d.md) |
+| *2100 | [GYM106849A](https://codeforces.com/gym/106849/problem/A) | Some elements should be different. Is it enough? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1203/solution/cf106849a.md) |
