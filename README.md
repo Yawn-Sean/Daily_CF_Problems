@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1100 | [GYM106849D](https://codeforces.com/gym/106849/problem/D) | Flipping? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1203/solution/cf106849d.md) |
-| *2100 | [GYM106849A](https://codeforces.com/gym/106849/problem/A) | Some elements should be different. Is it enough? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1203/solution/cf106849a.md) |
+| *1400 | [GYM106416A](https://codeforces.com/gym/106416/problem/A) | Relative order. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1204/solution/cf106416a.md) |
+| *1700 | [GYM106416B](https://codeforces.com/gym/106416/problem/B) | One by one. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1204/solution/cf106416b.md) |
