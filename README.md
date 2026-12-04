@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1400 | [GYM106416A](https://codeforces.com/gym/106416/problem/A) | Relative order. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1204/solution/cf106416a.md) |
-| *1700 | [GYM106416B](https://codeforces.com/gym/106416/problem/B) | One by one. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1204/solution/cf106416b.md) |
+| *1900 | [GYM106865C](https://codeforces.com/gym/106865/problem/C) | In the final tree, how are the vertices connected? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1205/solution/cf106865c.md) |
+| *2200 | [GYM106865A](https://codeforces.com/gym/106865/problem/A) | Operations can be transformed. And how can you check there's a way? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1205/solution/cf106865a.md) |
