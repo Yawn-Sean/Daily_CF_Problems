@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1900 | [GYM106865C](https://codeforces.com/gym/106865/problem/C) | In the final tree, how are the vertices connected? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1205/solution/cf106865c.md) |
-| *2200 | [GYM106865A](https://codeforces.com/gym/106865/problem/A) | Operations can be transformed. And how can you check there's a way? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1205/solution/cf106865a.md) |
+| *1200 (800 if you guess) | [GYM106874C](https://codeforces.com/gym/106874/problem/C) | Find a method to prove. $b-a$ . | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1207/solution/cf106874c.md) |
+| *1800 | [GYM106874A](https://codeforces.com/gym/106874/problem/A) | It's about jumping through blocks. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1207/solution/cf106874a.md) |
