@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1200 (800 if you guess) | [GYM106874C](https://codeforces.com/gym/106874/problem/C) | Find a method to prove. $b-a$ . | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1207/solution/cf106874c.md) |
-| *1800 | [GYM106874A](https://codeforces.com/gym/106874/problem/A) | It's about jumping through blocks. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1207/solution/cf106874a.md) |
+| *1200 | [GYM106855J](https://codeforces.com/gym/106855/problem/J) | Use different bit-lengths. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1208/solution/cf106855j.md) |
+| *2100 | [GYM106855I](https://codeforces.com/gym/106855/problem/I) | Actually, the answer doesn't change even if... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1208/solution/cf106855i.md) |
