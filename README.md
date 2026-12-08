@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1200 | [GYM106855J](https://codeforces.com/gym/106855/problem/J) | Use different bit-lengths. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1208/solution/cf106855j.md) |
-| *2100 | [GYM106855I](https://codeforces.com/gym/106855/problem/I) | Actually, the answer doesn't change even if... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1208/solution/cf106855i.md) |
+| *1600 | [GYM106881K](https://codeforces.com/gym/106881/problem/K) | Consider the value of each position from the start to the end. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1209/solution/cf106881k.md) |
+| *2200 | [GYM106881D](https://codeforces.com/gym/106881/problem/D) | $6$ queries to find out about one thing. Can you do it? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1209/solution/cf106881d.md) |
