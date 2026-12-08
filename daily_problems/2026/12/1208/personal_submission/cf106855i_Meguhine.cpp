@@ -1,4 +1,7 @@
 #define all(x) (x).begin(), (x).end()
+template <class T>
+inline bool updmx(T &x, const T &y) { return x < y ? x = y, 1 : 0; }
+
 using LL = long long;
 using PLL = pair<LL, LL>;
 #define x first
@@ -84,9 +87,7 @@ struct Main {
         }
         vector<PLL> b = merge(0, n - 1);
         LL ans = 0;
-        for (auto &p : b) {
-            updmx(ans, dot(p, p));
-        }
+        for (auto &p : b) updmx(ans, dot(p, p));
         cout << ans << "\n";
     }
     vector<PLL> merge(int l, int r) const {
