@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1600 | [GYM106881K](https://codeforces.com/gym/106881/problem/K) | Consider the value of each position from the start to the end. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1209/solution/cf106881k.md) |
-| *2200 | [GYM106881D](https://codeforces.com/gym/106881/problem/D) | $6$ queries to find out about one thing. Can you do it? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1209/solution/cf106881d.md) |
+| *1800 | [GYM106881A](https://codeforces.com/gym/106881/problem/A) | DP from the back. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1210/solution/cf106881a.md) |
+| *2100 | [GYM106881F](https://codeforces.com/gym/106881/problem/F) | How does a point become a median? And what's the curve it makes? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1210/solution/cf106881f.md) |
