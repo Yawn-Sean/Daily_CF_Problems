@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1800 | [GYM106881A](https://codeforces.com/gym/106881/problem/A) | DP from the back. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1210/solution/cf106881a.md) |
-| *2100 | [GYM106881F](https://codeforces.com/gym/106881/problem/F) | How does a point become a median? And what's the curve it makes? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1210/solution/cf106881f.md) |
+| *1500 | [GYM106884H](https://codeforces.com/gym/106884/problem/H) | Find some patterns. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1211/solution/cf106884h.md) |
+| *2200 | [GYM106881H](https://codeforces.com/gym/106881/problem/H) | Simulate the rounds in groups. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1211/solution/cf106881h.md) |
