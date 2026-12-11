@@ -21,7 +21,7 @@ struct Main {
                 if (r >= l * 4)
                     ans = 2;
                 else {
-                    LL x = LL(sqrt(r + 1));
+                    LL x = isqrt(r + 1);
                     if (x * x == r + 1) ans = 2;
                 }
             }
