@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1500 | [GYM106884H](https://codeforces.com/gym/106884/problem/H) | Find some patterns. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1211/solution/cf106884h.md) |
-| *2200 | [GYM106881H](https://codeforces.com/gym/106881/problem/H) | Simulate the rounds in groups. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1211/solution/cf106881h.md) |
+| *1700 | [GYM106884D](https://codeforces.com/gym/106884/problem/D) | DP. Reduce the steps. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1212/solution/cf106884d.md) |
+| *2000 | [GYM106885G](https://codeforces.com/gym/106885/problem/G) | Contributions and calculations. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1212/solution/cf106885g.md) |
