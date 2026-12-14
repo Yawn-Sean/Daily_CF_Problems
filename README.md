@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1600 | [GYM106897G](https://codeforces.com/gym/106897/problem/G) | Find the upper bound and prove it. There are only a few ways to reach this. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1214/solution/cf106897g.md) |
-| *2100 | [GYM106897J](https://codeforces.com/gym/106897/problem/J) | DP. What should you do to make sure a color doesn't get covered. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1214/solution/cf106897j.md) |
+| *1700 | [GYM106893D](https://codeforces.com/gym/106893/problem/D) | Some simple cases. And a whole class is left to solve. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1215/solution/cf106893d.md) |
+| *2100 | [GYM106897E](https://codeforces.com/gym/106897/problem/E) | Smaller and larger prime factors. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1215/solution/cf106897e.md) |
