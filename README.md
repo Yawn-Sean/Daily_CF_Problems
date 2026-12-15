@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1700 | [GYM106893D](https://codeforces.com/gym/106893/problem/D) | Some simple cases. And a whole class is left to solve. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1215/solution/cf106893d.md) |
-| *2100 | [GYM106897E](https://codeforces.com/gym/106897/problem/E) | Smaller and larger prime factors. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1215/solution/cf106897e.md) |
+| *1600 | [GYM106825G](https://codeforces.com/gym/106825/problem/G) | Under what circumstance is the answer $-1$ ? Otherwise, the answer is smaller than ... So you can use ... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1216/solution/cf106825g.md) |
+| *2300 | [GYM105388I](https://codeforces.com/gym/105388/problem/I) | When does the algorithm fail? And find the lower bound of the area. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1216/solution/cf105388i.md) |
