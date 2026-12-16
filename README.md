@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1600 | [GYM106825G](https://codeforces.com/gym/106825/problem/G) | Under what circumstance is the answer $-1$ ? Otherwise, the answer is smaller than ... So you can use ... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1216/solution/cf106825g.md) |
-| *2300 | [GYM105388I](https://codeforces.com/gym/105388/problem/I) | When does the algorithm fail? And find the lower bound of the area. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1216/solution/cf105388i.md) |
+| *1800 | [GYM106825C](https://codeforces.com/gym/106825/problem/C) | You need to find the last position where ... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1217/solution/cf106825c.md) |
+| *2100 | [GYM106881L](https://codeforces.com/gym/106881/problem/L) | You should read afterwards until ... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1217/solution/cf106881l.md) |
