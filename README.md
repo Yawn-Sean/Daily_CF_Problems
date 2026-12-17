@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1800 | [GYM106825C](https://codeforces.com/gym/106825/problem/C) | You need to find the last position where ... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1217/solution/cf106825c.md) |
-| *2100 | [GYM106881L](https://codeforces.com/gym/106881/problem/L) | You should read afterwards until ... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1217/solution/cf106881l.md) |
+| *1400 | [GYM106895C](https://codeforces.com/gym/106895/problem/C) | Iterate over possible pairs. Find the conditions. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1218/solution/cf106895c.md) |
+| *2100 | [GYM106905D](https://codeforces.com/gym/106905/problem/D) | Assume you can't use the button. Then add the buttons. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1218/solution/cf106905d.md) |
