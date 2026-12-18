@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1400 | [GYM106895C](https://codeforces.com/gym/106895/problem/C) | Iterate over possible pairs. Find the conditions. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1218/solution/cf106895c.md) |
-| *2100 | [GYM106905D](https://codeforces.com/gym/106905/problem/D) | Assume you can't use the button. Then add the buttons. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1218/solution/cf106905d.md) |
+| *1600 | [GYM106905F](https://codeforces.com/gym/106905/problem/F) | You can fold the parking lot. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1219/solution/cf106905f.md) |
+| *2100 | [GYM106905C](https://codeforces.com/gym/106905/problem/C) | How can you determine the number of rounds of bubble sort? And iterate over possible prefixes. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1219/solution/cf106905c.md) |
