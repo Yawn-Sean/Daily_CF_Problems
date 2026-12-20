@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1600 | [GYM106905F](https://codeforces.com/gym/106905/problem/F) | You can fold the parking lot. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1219/solution/cf106905f.md) |
-| *2100 | [GYM106905C](https://codeforces.com/gym/106905/problem/C) | How can you determine the number of rounds of bubble sort? And iterate over possible prefixes. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1219/solution/cf106905c.md) |
+| *1200 | [GYM106895A](https://codeforces.com/gym/106895/problem/A) | Something just never changes. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1221/solution/cf106895a.md) |
+| *2000 | [GYM102500A](https://codeforces.com/gym/102500/problem/A) | Prefix sums for each problem count. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1221/solution/cf102500a.md) |
