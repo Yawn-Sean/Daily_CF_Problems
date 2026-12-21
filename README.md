@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1200 | [GYM106895A](https://codeforces.com/gym/106895/problem/A) | Something just never changes. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1221/solution/cf106895a.md) |
-| *2000 | [GYM102500A](https://codeforces.com/gym/102500/problem/A) | Prefix sums for each problem count. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1221/solution/cf102500a.md) |
+| *1500 | [GYM106884I](https://codeforces.com/gym/106884/problem/I) | Lower bound. And it can be reached. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1222/solution/cf106884i.md) |
+| *2400 | [GYM106881I](https://codeforces.com/gym/106881/problem/I) | For each $i$ , how can you check a prefix of length $l$ can all have a non-larger score? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1222/solution/cf106881i.md) |
