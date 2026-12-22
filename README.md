@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1500 | [GYM106884I](https://codeforces.com/gym/106884/problem/I) | Lower bound. And it can be reached. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1222/solution/cf106884i.md) |
-| *2400 | [GYM106881I](https://codeforces.com/gym/106881/problem/I) | For each $i$ , how can you check a prefix of length $l$ can all have a non-larger score? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1222/solution/cf106881i.md) |
+| *1500 | [GYM105712J](https://codeforces.com/gym/105712/problem/J) | Actually the permutations is easier to construct than you think. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1223/solution/cf105712j.md) |
+| *1900 | [GYM105672F](https://codeforces.com/gym/105672/problem/F) | If you can't do the operation ... And what can you change? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1223/solution/cf105672f.md) |
