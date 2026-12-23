@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1500 | [GYM105712J](https://codeforces.com/gym/105712/problem/J) | Actually the permutations is easier to construct than you think. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1223/solution/cf105712j.md) |
-| *1900 | [GYM105672F](https://codeforces.com/gym/105672/problem/F) | If you can't do the operation ... And what can you change? | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1223/solution/cf105672f.md) |
+| *1500 | [GYM105712H](https://codeforces.com/gym/105712/problem/H) | Lefts and rights must be separate. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1224/solution/cf105712h.md) |
+| *1900 | [GYM105712K](https://codeforces.com/gym/105712/problem/K) | Somehow a two-layer game. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1224/solution/cf105712k.md) |
