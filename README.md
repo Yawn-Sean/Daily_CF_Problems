@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1500 | [GYM105712H](https://codeforces.com/gym/105712/problem/H) | Lefts and rights must be separate. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1224/solution/cf105712h.md) |
-| *1900 | [GYM105712K](https://codeforces.com/gym/105712/problem/K) | Somehow a two-layer game. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1224/solution/cf105712k.md) |
+| *1600 | [GYM105712E](https://codeforces.com/gym/105712/problem/E) | Change one position without affecting the others. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1225/solution/cf105712e.md) |
+| *2000 | [GYM105698D](https://codeforces.com/gym/105698/problem/D) | The sum of depths is equal to ... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1225/solution/cf105698d.md) |
