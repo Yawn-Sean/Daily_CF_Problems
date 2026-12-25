@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1600 | [GYM105712E](https://codeforces.com/gym/105712/problem/E) | Change one position without affecting the others. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1225/solution/cf105712e.md) |
-| *2000 | [GYM105698D](https://codeforces.com/gym/105698/problem/D) | The sum of depths is equal to ... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1225/solution/cf105698d.md) |
+| *1200 | [GYM105712L](https://codeforces.com/gym/105712/problem/L) | Inclusion-exclusion. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1226/solution/cf105712l.md) |
+| *2000 | [GYM105698E](https://codeforces.com/gym/105698/problem/E) | Some must be the same. Some must be different. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1226/solution/cf105698e.md) |
