@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1200 | [GYM105712L](https://codeforces.com/gym/105712/problem/L) | Inclusion-exclusion. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1226/solution/cf105712l.md) |
-| *2000 | [GYM105698E](https://codeforces.com/gym/105698/problem/E) | Some must be the same. Some must be different. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1226/solution/cf105698e.md) |
+| *1800 | [GYM105705C](https://codeforces.com/gym/105705/problem/C) | Iterate over possible $[l,r]$ . | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1228/solution/cf105705c.md) |
+| *2000 | [GYM106927I](https://codeforces.com/gym/106927/problem/I) | Prefixes. Some are quite easy. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1228/solution/cf106927i.md) |
