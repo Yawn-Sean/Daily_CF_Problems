@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1800 | [GYM105705C](https://codeforces.com/gym/105705/problem/C) | Iterate over possible $[l,r]$ . | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1228/solution/cf105705c.md) |
-| *2000 | [GYM106927I](https://codeforces.com/gym/106927/problem/I) | Prefixes. Some are quite easy. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1228/solution/cf106927i.md) |
+| *1500 | [GYM106925C](https://codeforces.com/gym/106925/problem/C) | Guess the final status. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1229/solution/cf106925c.md) |
+| *2000 | [GYM106925F](https://codeforces.com/gym/106925/problem/F) | Merge the two components and their information. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1229/solution/cf106925f.md) |
