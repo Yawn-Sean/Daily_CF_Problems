@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1500 | [GYM106925C](https://codeforces.com/gym/106925/problem/C) | Guess the final status. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1229/solution/cf106925c.md) |
-| *2000 | [GYM106925F](https://codeforces.com/gym/106925/problem/F) | Merge the two components and their information. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1229/solution/cf106925f.md) |
+| *1500 | [GYM106925A](https://codeforces.com/gym/106925/problem/A) | It's only about giving different ... to ... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1230/solution/cf106925a.md) |
+| *2000 | [GYM102483C](https://codeforces.com/gym/102483/problem/C) | Consider some special cases. Slowly rotate it. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1230/solution/cf102483c.md) |
