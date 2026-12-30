@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1500 | [GYM106925A](https://codeforces.com/gym/106925/problem/A) | It's only about giving different ... to ... | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1230/solution/cf106925a.md) |
-| *2000 | [GYM102483C](https://codeforces.com/gym/102483/problem/C) | Consider some special cases. Slowly rotate it. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1230/solution/cf102483c.md) |
+| *1500 | [GYM105705D](https://codeforces.com/gym/105705/problem/D) | It's quite easy to satisfy. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1231/solution/cf105705d.md) |
+| *1700 | [GYM106923N](https://codeforces.com/gym/106923/problem/N) | Consider some special cases. Slowly rotate it. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1231/solution/cf106923n.md) |
