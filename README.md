@@ -24,5 +24,5 @@ Here are the current statistics of submissions: [Link](https://yawn-sean.github.
 
 | Difficulty | Problems | Hints | Solution |
 | ---------- | -------- | ----- | -------- |
-| *1500 | [GYM105705D](https://codeforces.com/gym/105705/problem/D) | It's quite easy to satisfy. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1231/solution/cf105705d.md) |
-| *1700 | [GYM106923N](https://codeforces.com/gym/106923/problem/N) | Consider some special cases. Slowly rotate it. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2026/12/1231/solution/cf106923n.md) |
+| *1700 | [GYM106923A](https://codeforces.com/gym/106923/problem/A) | Interval DP, but you don't need to consider  them all. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2027/01/0101/solution/cf106923a.md) |
+| *2100 | [GYM106923L](https://codeforces.com/gym/106923/problem/L) | Find the math formula. Somehow it can be simplified. | [Editorial](https://github.com/Yawn-Sean/Daily_CF_Problems/blob/main/daily_problems/2027/01/0101/solution/cf106923l.md) |
